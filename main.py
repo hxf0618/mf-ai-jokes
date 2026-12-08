@@ -13,6 +13,7 @@ none of those apply (local validation) write beside this script.
 import os
 
 JOKE = (
+    # Punchline turns on the reversal: the human now works for the machine.
     "The AI promised to replace my job, so now I spend all day writing "
     "detailed instructions for the machine that was supposed to replace me."
 )
